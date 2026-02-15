@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.bin
+*.pt
+*.pth
+
+# FAISS files (optional)
+*.faiss
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1502 @@
+[
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "*",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "What affects interest rate?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can I pay EMI early?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What happens if EMI is missed?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "Why did my transaction fail?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "How do I check transaction status?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I reset my password?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "This depends on your bank's policy and your account eligibility."
+  },
+  {
+    "instruction": "How is interest calculated?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How long does loan approval take?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How can I apply for a home loan?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What is EMI?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I cancel a transfer?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How can I check my balance?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What documents are required for a loan?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "Am I eligible for a personal loan?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "How long do transfers take?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "How do I view transactions?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "You may contact customer support for further assistance."
+  },
+  {
+    "instruction": "How do I transfer money?",
+    "input": "",
+    "output": "This service is available through secure banking channels."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "Please check your account for updated information."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "Can interest rate change?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How is EMI calculated?",
+    "input": "",
+    "output": "Please ensure your account meets all eligibility requirements."
+  },
+  {
+    "instruction": "What affects loan eligibility?",
+    "input": "",
+    "output": "Your bank will verify details before processing your request."
+  },
+  {
+    "instruction": "What is loan interest rate?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "How do I activate my account?",
+    "input": "",
+    "output": "Processing time may vary depending on bank policies."
+  },
+  {
+    "instruction": "Can I change my EMI date?",
+    "input": "",
+    "output": "You can perform this action using your bank's official mobile app or website."
+  },
+  {
+    "instruction": "Is interest fixed or floating?",
+    "input": "",
+    "output": "Please log in to your bank account and navigate to the appropriate section."
+  },
+  {
+    "instruction": "How do I update my profile?",
+    "input": "",
+    "output": "This information is available in your banking dashboard."
+  }
+]
